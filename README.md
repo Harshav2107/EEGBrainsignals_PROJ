@@ -4,7 +4,7 @@ Full-stack app: **FastAPI backend + React/Vite/Tailwind dashboard** for the
 Home-Appliance-Control ERP-BCI dataset.
 
 ## Layout
-
+a
 ```
 backend/
   main.py                  # FastAPI service (POST /api/predict)
